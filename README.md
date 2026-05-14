@@ -1,90 +1,57 @@
 # 🏏 IPL Analysis Dashboard | Power BI Project
 
-An interactive and data-driven Power BI dashboard designed to analyze Indian Premier League (IPL) statistics from 2008–2025.  
-This project provides insights into team performance, player achievements, points tables, and season-wise analytics using powerful visualizations and filters.
+An interactive and data-driven Power BI dashboard designed to analyze Indian Premier League (IPL) statistics from 2008–2025.
+
+This project provides insights into:
+- Team performance
+- Orange Cap & Purple Cap stats
+- Points table analysis
+- Season-wise IPL trends
+- Interactive dashboard filtering
 
 ---
 
-# 📌 Project Overview
+## 🚀 Key Features
 
-The dashboard helps users explore IPL data through dynamic and interactive visualizations.  
-Users can filter data season-wise and analyze team and player performance with real-time dashboard interactions.
-
----
-
-# 🚀 Key Features
-
-✅ Season-wise IPL analysis  
-✅ Interactive filters & slicers  
-✅ Orange Cap & Purple Cap statistics  
-✅ Team performance comparison  
-✅ Points table analysis  
-✅ KPI cards for quick insights  
-✅ Clean and professional UI design  
-✅ Dynamic visual updates
+- Season-wise IPL analysis
+- Interactive filters & slicers
+- Dynamic visualizations
+- KPI cards and analytics
+- Team performance comparison
+- Top players statistics
+- Professional dashboard UI
 
 ---
 
-# 🛠️ Tools & Technologies Used
+## 🛠️ Tools & Technologies Used
 
-| Tool | Purpose |
-|------|----------|
-| Power BI | Dashboard Development |
-| Excel | Data Cleaning & Dataset |
-| DAX | Calculations & Measures |
-| Data Visualization | Insights & Analytics |
+- Power BI
+- Excel
+- DAX
+- Data Visualization
 
 ---
 
-# 📊 Dashboard Insights
+## 📊 Dashboard Insights
 
 - Total matches played
-- Winning team analysis
+- Winning teams analysis
 - Top run scorers
 - Top wicket takers
 - Team-wise performance
-- Season performance trends
 - Points table standings
 
 ---
 
-# 📷 Dashboard Preview
-
-(Add dashboard screenshots here)
-
----
-
-# 🎥 Project Demo Video
-
-(Add your screen recording video or GitHub video link here)
-
----
-
-# 📂 Project Files Included
+## 📂 Project Files
 
 - Power BI Dashboard (.pbix)
 - Dataset files
-- Dashboard screenshots
+- Screenshots
 - Demo video
-- README documentation
 
 ---
 
-# 📈 Future Improvements
+## 👩‍💻 Author
 
-- Live IPL API integration
-- Advanced player comparison
-- Predictive analytics using Machine Learning
-- Mobile optimized dashboard
-
----
-
-# 👩‍💻 Author
-
-**Mrunali Sonawane**
-
----
-
-# ⭐ If you like this project
-
-Give this repository a ⭐ on GitHub.
+Mrunali Sonawane
